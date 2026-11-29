@@ -1,5 +1,5 @@
 const string  PLUGIN_COLOR = "\\$6af";
-const string  PLUGIN_ICON  = Icons::Fire;
+const string  PLUGIN_ICON  = Icons::Gavel;
 Meta::Plugin@ PLUGIN_META  = Meta::ExecutingPlugin();
 const string  PLUGIN_TITLE = PLUGIN_COLOR + PLUGIN_ICON + "\\$g " + PLUGIN_META.Name;
 
