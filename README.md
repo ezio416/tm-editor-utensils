@@ -1,7 +1,7 @@
 ![](https://img.shields.io/badge/Signed-No-FF3333)
 ![](https://img.shields.io/badge/Game-TM-blue)
 
-# Editor Tools
+# Editor Utensils
 
 Some tools for the map editor.
 
